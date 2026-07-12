@@ -1,0 +1,6 @@
+html { scroll-behavior: smooth; scroll-padding-top: 78px; }
+body { margin: 0; font-family: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif; color: #2E2620; background: #FBF7F0; }
+a { color: #A6512E; }
+a:hover { color: #8C4023; }
+html:not([data-lang="en"]) [lang="en"] { display: none !important; }
+html[data-lang="en"] [lang="es"] { display: none !important; }

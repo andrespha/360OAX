@@ -1,0 +1,85 @@
+<header id="inicio" data-screen-label="Portada" style="position: relative; min-height: 86vh; display: flex; align-items: flex-end; background-color: #2E2620; background-image: url('https://i.ibb.co/MyDMmJYt/Habitaci-n-erudito-1.jpg'); background-size: cover; background-position: center 40%;">
+  <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(26,18,12,0.30) 0%, rgba(26,18,12,0.18) 40%, rgba(26,18,12,0.78) 100%);"></div>
+  <div class="container" style="position: relative; padding-bottom: 72px; padding-top: 140px;">
+    <div style="max-width: 940px; display: flex; flex-direction: column; gap: 18px;">
+      <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: rgba(251,247,240,0.85);">
+        <span lang="es">Casona colonial · Oaxaca de Juárez</span><span lang="en">Colonial townhouse · Oaxaca de Juárez</span>
+      </p>
+      <h1 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: clamp(42px, 6vw, 72px); line-height: 1.05; color: #FBF7F0; text-wrap: balance;">
+        <span lang="es">Siete balcones sobre el corazón de Oaxaca</span>
+        <span lang="en">Seven balconies over the heart of Oaxaca</span>
+      </h1>
+      <p style="margin: 0; max-width: 620px; font-size: 19px; line-height: 1.55; color: rgba(251,247,240,0.92);">
+        <span lang="es">Frente a la Biblioteca Pública del Estado y a media calle del andador Macedonio Alcalá. Siete habitaciones con nombre e historia propios, y desayuno incluido cada mañana.</span>
+        <span lang="en">Across from the State Public Library, half a block from the Macedonio Alcalá promenade. Seven rooms, each with its own name and story — breakfast included every morning.</span>
+      </p>
+      <div style="margin-top: 14px; background: rgba(251,247,240,0.97); border-radius: 8px; padding: 16px 16px 14px; box-shadow: 0 18px 44px rgba(26,18,12,0.38); display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end;">
+        <div style="flex: 1 1 140px;">
+          <label for="rsv2-in" style="display: block; margin-bottom: 4px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Llegada</span><span lang="en">Check-in</span></label>
+          <input type="date" id="rsv2-in" class="form-control" style="border: 1px solid #DCCDB8; background: #FFFFFF; border-radius: 4px; padding: 9px 10px; font-size: 14.5px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+        </div>
+        <div style="flex: 1 1 140px;">
+          <label for="rsv2-out" style="display: block; margin-bottom: 4px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Salida</span><span lang="en">Check-out</span></label>
+          <input type="date" id="rsv2-out" class="form-control" style="border: 1px solid #DCCDB8; background: #FFFFFF; border-radius: 4px; padding: 9px 10px; font-size: 14.5px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+        </div>
+        <div style="flex: 0 1 140px;">
+          <label for="rsv2-guests-es" style="display: block; margin-bottom: 4px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Huéspedes</span><span lang="en">Guests</span></label>
+          <select id="rsv2-guests-es" lang="es" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 9px 10px; font-size: 14.5px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="1">1 persona</option>
+            <option value="2">2 personas</option>
+            <option value="3">3 personas</option>
+            <option value="4">4 personas</option>
+            <option value="5">5 personas</option>
+            <option value="6">6 personas</option>
+          </select>
+          <select id="rsv2-guests-en" lang="en" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 9px 10px; font-size: 14.5px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="1">1 guest</option>
+            <option value="2">2 guests</option>
+            <option value="3">3 guests</option>
+            <option value="4">4 guests</option>
+            <option value="5">5 guests</option>
+            <option value="6">6 guests</option>
+          </select>
+        </div>
+        <div style="flex: 1 1 190px;">
+          <label for="rsv2-room-es" style="display: block; margin-bottom: 4px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Habitación</span><span lang="en">Room</span></label>
+          <select id="rsv2-room-es" lang="es" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 9px 10px; font-size: 14.5px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="any">La que esté disponible</option>
+            <option value="reencuentro">Reencuentro — Suite Nupcial</option>
+            <option value="bellavista">Bellavista</option>
+            <option value="suenos">De los Sueños</option>
+            <option value="erudito">Erudito</option>
+            <option value="suspiro">Suspiro</option>
+            <option value="jurisconsulto">Jurisconsulto</option>
+            <option value="compania">Compañía</option>
+          </select>
+          <select id="rsv2-room-en" lang="en" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 9px 10px; font-size: 14.5px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="any">Any available room</option>
+            <option value="reencuentro">Reencuentro — Bridal Suite</option>
+            <option value="bellavista">Bellavista</option>
+            <option value="suenos">De los Sueños</option>
+            <option value="erudito">Erudito</option>
+            <option value="suspiro">Suspiro</option>
+            <option value="jurisconsulto">Jurisconsulto</option>
+            <option value="compania">Compañía</option>
+          </select>
+        </div>
+        <button type="button" onclick="csbSubmit('rsv2', false)" class="d-inline-flex align-items-center justify-content-center" style="flex: 1 1 200px; gap: 9px; background: var(--accent, #A6512E); color: #FBF7F0; border: none; border-radius: 4px; padding: 10px 16px; font-size: 15px; font-weight: 600; cursor: pointer;" data-hover="background: color-mix(in oklab, var(--accent, #A6512E) 82%, black);">
+          <i class="bi bi-whatsapp" style="font-size: 17px;"></i>
+          <span lang="es">Reservar</span><span lang="en">Book now</span>
+        </button>
+        <div id="rsv2-error" role="alert" style="display: none; flex-basis: 100%; margin-top: 2px; font-size: 14px; font-weight: 600; color: #A3341F;"></div>
+      </div>
+      <div class="d-flex flex-wrap align-items-center" style="gap: 22px; margin-top: 4px;">
+        <a href="#habitaciones" class="d-inline-flex align-items-center" style="gap: 8px; color: rgba(251,247,240,0.88); text-decoration: none; font-size: 15px; font-weight: 600;" data-hover="color: #FBF7F0;">
+          <span lang="es">Ver habitaciones</span><span lang="en">See the rooms</span>
+          <i class="bi bi-arrow-down"></i>
+        </a>
+        <a href="tel:+529515160133" class="d-inline-flex align-items-center" style="gap: 8px; color: rgba(251,247,240,0.88); text-decoration: none; font-size: 15px; font-weight: 600;" data-hover="color: #FBF7F0;">
+          <i class="bi bi-telephone"></i>
+          <span>951 516 0133</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,88 @@
+<section id="reservar" data-screen-label="Reservar" style="background: #F3EBDE; padding: 96px 0;">
+  <div class="container" style="max-width: 960px;">
+    <div style="display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center; margin-bottom: 34px;">
+      <p style="margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: var(--accent, #A6512E);">
+        <span lang="es">Reservas</span><span lang="en">Bookings</span>
+      </p>
+      <h2 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: clamp(32px, 3.6vw, 44px); line-height: 1.12; color: #2E2620; text-wrap: balance;">
+        <span lang="es">Reserva directo por WhatsApp</span>
+        <span lang="en">Book directly on WhatsApp</span>
+      </h2>
+      <p style="margin: 0; max-width: 560px; font-size: 16px; line-height: 1.6; color: #6E6053;">
+        <span lang="es">Elige tus fechas y habitación; tu mensaje llega directo a la recepción del hotel.</span>
+        <span lang="en">Pick your dates and room; your message goes straight to the hotel's front desk.</span>
+      </p>
+    </div>
+    <div style="background: #FFFDF9; border: 1px solid #E4D9C8; border-radius: 8px; padding: 30px 28px;">
+      <div class="row g-3">
+        <div class="col-6 col-lg-3">
+          <label for="rsv-in" style="display: block; margin-bottom: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Llegada</span><span lang="en">Check-in</span></label>
+          <input type="date" id="rsv-in" class="form-control" style="border: 1px solid #DCCDB8; background: #FFFFFF; border-radius: 4px; padding: 10px 12px; font-size: 15px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+        </div>
+        <div class="col-6 col-lg-3">
+          <label for="rsv-out" style="display: block; margin-bottom: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Salida</span><span lang="en">Check-out</span></label>
+          <input type="date" id="rsv-out" class="form-control" style="border: 1px solid #DCCDB8; background: #FFFFFF; border-radius: 4px; padding: 10px 12px; font-size: 15px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+        </div>
+        <div class="col-6 col-lg-2">
+          <label for="rsv-guests-es" style="display: block; margin-bottom: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Huéspedes</span><span lang="en">Guests</span></label>
+          <select id="rsv-guests-es" lang="es" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 10px 12px; font-size: 15px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="1">1 persona</option>
+            <option value="2">2 personas</option>
+            <option value="3">3 personas</option>
+            <option value="4">4 personas</option>
+            <option value="5">5 personas</option>
+            <option value="6">6 personas</option>
+          </select>
+          <select id="rsv-guests-en" lang="en" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 10px 12px; font-size: 15px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="1">1 guest</option>
+            <option value="2">2 guests</option>
+            <option value="3">3 guests</option>
+            <option value="4">4 guests</option>
+            <option value="5">5 guests</option>
+            <option value="6">6 guests</option>
+          </select>
+        </div>
+        <div class="col-6 col-lg-4">
+          <label for="rsv-room-es" style="display: block; margin-bottom: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Habitación</span><span lang="en">Room</span></label>
+          <select id="rsv-room-es" lang="es" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 10px 12px; font-size: 15px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="any">La que esté disponible</option>
+            <option value="reencuentro">Reencuentro — Suite Nupcial</option>
+            <option value="bellavista">Bellavista</option>
+            <option value="suenos">De los Sueños</option>
+            <option value="erudito">Erudito</option>
+            <option value="suspiro">Suspiro</option>
+            <option value="jurisconsulto">Jurisconsulto</option>
+            <option value="compania">Compañía</option>
+          </select>
+          <select id="rsv-room-en" lang="en" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 10px 12px; font-size: 15px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="any">Any available room</option>
+            <option value="reencuentro">Reencuentro — Bridal Suite</option>
+            <option value="bellavista">Bellavista</option>
+            <option value="suenos">De los Sueños</option>
+            <option value="erudito">Erudito</option>
+            <option value="suspiro">Suspiro</option>
+            <option value="jurisconsulto">Jurisconsulto</option>
+            <option value="compania">Compañía</option>
+          </select>
+        </div>
+      </div>
+      <div class="row g-3 align-items-end" style="margin-top: 2px;">
+        <div class="col-lg-6">
+          <label for="rsv-name" style="display: block; margin-bottom: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">A nombre de (opcional)</span><span lang="en">Name (optional)</span></label>
+          <input type="text" id="rsv-name" class="form-control" style="border: 1px solid #DCCDB8; background: #FFFFFF; border-radius: 4px; padding: 10px 12px; font-size: 15px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+        </div>
+        <div class="col-lg-6">
+          <button type="button" onclick="csbSubmit('rsv', true)" class="w-100 d-inline-flex align-items-center justify-content-center" style="gap: 10px; background: var(--accent, #A6512E); color: #FBF7F0; border: none; border-radius: 4px; padding: 13px 20px; font-size: 15.5px; font-weight: 600; cursor: pointer;" data-hover="background: color-mix(in oklab, var(--accent, #A6512E) 82%, black);">
+            <i class="bi bi-whatsapp" style="font-size: 18px;"></i>
+            <span lang="es">Enviar reserva por WhatsApp</span><span lang="en">Send booking via WhatsApp</span>
+          </button>
+        </div>
+      </div>
+      <div id="rsv-error" role="alert" style="display: none; margin-top: 14px; font-size: 14.5px; font-weight: 600; color: #A3341F;"></div>
+      <p style="margin: 14px 0 0; font-size: 13.5px; line-height: 1.55; color: #8A7A66;">
+        <span lang="es">Sin pagos en línea: el hotel confirma disponibilidad y tarifa directamente contigo. También por teléfono: <a href="tel:+529515160133" style="font-weight: 600;">951 516 0133</a>.</span>
+        <span lang="en">No online payment — the hotel confirms availability and rate with you directly. Or call <a href="tel:+529515160133" style="font-weight: 600;">951 516 0133</a>.</span>
+      </p>
+    </div>
+  </div>
+</section>

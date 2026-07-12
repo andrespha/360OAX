@@ -1,0 +1,38 @@
+<nav class="navbar navbar-expand-lg sticky-top" data-screen-label="Navegación" style="background: rgba(251,247,240,0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid #E4D9C8; padding-top: 10px; padding-bottom: 10px;">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#inicio" style="gap: 12px; line-height: 1.1;">
+      <img src="assets/img/logo-nav.png" alt="Logo Hotel Casa de Siete Balcones" style="height: 52px; width: auto;">
+      <span class="d-flex flex-column" style="gap: 1px;">
+        <span style="font-family: Marcellus, serif; font-size: 21px; color: #2E2620; letter-spacing: 0.02em;">Casa Siete Balcones</span>
+        <span style="font-size: 10.5px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent, #A6512E);">
+          <span lang="es">Hotel · Centro Histórico de Oaxaca</span><span lang="en">Hotel · Oaxaca Historic Center</span>
+        </span>
+      </span>
+    </a>
+
+    <div class="d-flex align-items-center order-lg-2" style="gap: 10px;">
+      <button type="button" onclick="toggleLang()" class="d-inline-flex align-items-center" style="gap: 7px; background: transparent; border: 1px solid #D8CBB6; border-radius: 999px; padding: 6px 14px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; color: #6E6053; cursor: pointer;" data-hover="border-color: var(--accent, #A6512E); color: var(--accent, #A6512E);">
+        <i class="bi bi-globe2"></i>
+        <span lang="es">EN</span><span lang="en">ES</span>
+      </button>
+      <a href="tel:+529515160133" class="d-none d-md-inline-flex align-items-center" style="gap: 8px; border: 1px solid var(--accent, #A6512E); color: var(--accent, #A6512E); border-radius: 999px; padding: 6px 16px; font-size: 13.5px; font-weight: 600; text-decoration: none;" data-hover="background: var(--accent, #A6512E); color: #FBF7F0;">
+        <i class="bi bi-telephone"></i>
+        <span>951 516 0133</span>
+      </a>
+      <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Menú" style="border-color: #D8CBB6;">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+
+    <div class="collapse navbar-collapse order-lg-1" id="navMain">
+      <ul class="navbar-nav ms-auto me-lg-4" style="gap: 2px;">
+        <li class="nav-item"><a class="nav-link" href="#la-casa" style="color: #2E2620; font-weight: 500; font-size: 15px;" data-hover="color: var(--accent, #A6512E);"><span lang="es">La casa</span><span lang="en">The house</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#habitaciones" style="color: #2E2620; font-weight: 500; font-size: 15px;" data-hover="color: var(--accent, #A6512E);"><span lang="es">Habitaciones</span><span lang="en">Rooms</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#servicios" style="color: #2E2620; font-weight: 500; font-size: 15px;" data-hover="color: var(--accent, #A6512E);"><span lang="es">Servicios</span><span lang="en">Amenities</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria" style="color: #2E2620; font-weight: 500; font-size: 15px;" data-hover="color: var(--accent, #A6512E);"><span lang="es">Galería</span><span lang="en">Gallery</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#ubicacion" style="color: #2E2620; font-weight: 500; font-size: 15px;" data-hover="color: var(--accent, #A6512E);"><span lang="es">Ubicación</span><span lang="en">Location</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#reservar" style="color: var(--accent, #A6512E); font-weight: 600; font-size: 15px;" data-hover="color: color-mix(in oklab, var(--accent, #A6512E) 82%, black);"><span lang="es">Reservar</span><span lang="en">Book now</span></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Hotel Casa Siete Balcones — Centro Histórico de Oaxaca</title>
+  <meta name="description" content="Casona colonial de siete habitaciones frente a la Biblioteca Pública del Estado, a media calle del andador Macedonio Alcalá. Desayuno incluido. Reservas: 951 516 0133.">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="assets/img/logo-nav.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body>
+
+<div style="--accent: #A6512E;">
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg sticky-top" data-screen-label="Navegación" style="background: rgba(251,247,240,0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid #E4D9C8; padding-top: 10px; padding-bottom: 10px;">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#inicio" style="gap: 12px; line-height: 1.1;">
+      <img src="assets/img/logo-nav.png" alt="Logo Hotel Casa de Siete Balcones" style="height: 52px; width: auto;">
+      <span class="d-flex flex-column" style="gap: 1px;">
+        <span style="font-family: Marcellus, serif; font-size: 21px; color: #2E2620; letter-spacing: 0.02em;">Casa Siete Balcones</span>
+        <span style="font-size: 10.5px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent, #A6512E);">
+          <span lang="es">Hotel · Centro Histórico de Oaxaca</span><span lang="en">Hotel · Oaxaca Historic Center</span>
+        </span>
+      </span>
+    </a>
+
+    <div class="d-flex align-items-center order-lg-2" style="gap: 10px;">
+      <button type="button" onclick="toggleLang()" class="d-inline-flex align-items-center" style="gap: 7px; background: transparent; border: 1px solid #D8CBB6; border-radius: 999px; padding: 6px 14px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; color: #6E6053; cursor: pointer;" data-hover="border-color: var(--accent, #A6512E); color: var(--accent, #A6512E);">
+        <i class="bi bi-globe2"></i>
+        <span lang="es">EN</span><span lang="en">ES</span>
+      </button>
+      <a href="tel:+529515160133" class="d-none d-md-inline-flex align-items-center" style="gap: 8px; border: 1px solid var(--accent, #A6512E); color: var(--accent, #A6512E); border-radius: 999px; padding: 6px 16px; font-size: 13.5px; font-weight: 600; text-decoration: none;" data-hover="background: var(--accent, #A6512E); color: #FBF7F0;">
+        <i class="bi bi-telephone"></i>
+        <span>951 516 0133</span>
+      </a>
+      <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Menú" style="border-color: #D8CBB6;">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+
+    <div class="collapse navbar-collapse order-lg-1" id="navMain">
+      <ul class="navbar-nav ms-auto me-lg-4" style="gap: 2px;">
+        <li class="nav-item"><a class="nav-link" href="#la-casa" style="color: #2E2620; font-weight: 500; font-size: 15px;" data-hover="color: var(--accent, #A6512E);"><span lang="es">La casa</span><span lang="en">The house</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#habitaciones" style="color: #2E2620; font-weight: 500; font-size: 15px;" data-hover="color: var(--accent, #A6512E);"><span lang="es">Habitaciones</span><span lang="en">Rooms</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#servicios" style="color: #2E2620; font-weight: 500; font-size: 15px;" data-hover="color: var(--accent, #A6512E);"><span lang="es">Servicios</span><span lang="en">Amenities</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria" style="color: #2E2620; font-weight: 500; font-size: 15px;" data-hover="color: var(--accent, #A6512E);"><span lang="es">Galería</span><span lang="en">Gallery</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#ubicacion" style="color: #2E2620; font-weight: 500; font-size: 15px;" data-hover="color: var(--accent, #A6512E);"><span lang="es">Ubicación</span><span lang="en">Location</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#reservar" style="color: var(--accent, #A6512E); font-weight: 600; font-size: 15px;" data-hover="color: color-mix(in oklab, var(--accent, #A6512E) 82%, black);"><span lang="es">Reservar</span><span lang="en">Book now</span></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- ============ HERO ============ -->
+<header id="inicio" data-screen-label="Portada" style="position: relative; min-height: 86vh; display: flex; align-items: flex-end; background-color: #2E2620; background-image: url('https://i.ibb.co/MyDMmJYt/Habitaci-n-erudito-1.jpg'); background-size: cover; background-position: center 40%;">
+  <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(26,18,12,0.30) 0%, rgba(26,18,12,0.18) 40%, rgba(26,18,12,0.78) 100%);"></div>
+  <div class="container" style="position: relative; padding-bottom: 72px; padding-top: 140px;">
+    <div style="max-width: 940px; display: flex; flex-direction: column; gap: 18px;">
+      <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: rgba(251,247,240,0.85);">
+        <span lang="es">Casona colonial · Oaxaca de Juárez</span><span lang="en">Colonial townhouse · Oaxaca de Juárez</span>
+      </p>
+      <h1 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: clamp(42px, 6vw, 72px); line-height: 1.05; color: #FBF7F0; text-wrap: balance;">
+        <span lang="es">Siete balcones sobre el corazón de Oaxaca</span>
+        <span lang="en">Seven balconies over the heart of Oaxaca</span>
+      </h1>
+      <p style="margin: 0; max-width: 620px; font-size: 19px; line-height: 1.55; color: rgba(251,247,240,0.92);">
+        <span lang="es">Frente a la Biblioteca Pública del Estado y a media calle del andador Macedonio Alcalá. Siete habitaciones con nombre e historia propios, y desayuno incluido cada mañana.</span>
+        <span lang="en">Across from the State Public Library, half a block from the Macedonio Alcalá promenade. Seven rooms, each with its own name and story — breakfast included every morning.</span>
+      </p>
+      <div style="margin-top: 14px; background: rgba(251,247,240,0.97); border-radius: 8px; padding: 16px 16px 14px; box-shadow: 0 18px 44px rgba(26,18,12,0.38); display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end;">
+        <div style="flex: 1 1 140px;">
+          <label for="rsv2-in" style="display: block; margin-bottom: 4px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Llegada</span><span lang="en">Check-in</span></label>
+          <input type="date" id="rsv2-in" class="form-control" style="border: 1px solid #DCCDB8; background: #FFFFFF; border-radius: 4px; padding: 9px 10px; font-size: 14.5px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+        </div>
+        <div style="flex: 1 1 140px;">
+          <label for="rsv2-out" style="display: block; margin-bottom: 4px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Salida</span><span lang="en">Check-out</span></label>
+          <input type="date" id="rsv2-out" class="form-control" style="border: 1px solid #DCCDB8; background: #FFFFFF; border-radius: 4px; padding: 9px 10px; font-size: 14.5px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+        </div>
+        <div style="flex: 0 1 140px;">
+          <label for="rsv2-guests-es" style="display: block; margin-bottom: 4px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Huéspedes</span><span lang="en">Guests</span></label>
+          <select id="rsv2-guests-es" lang="es" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 9px 10px; font-size: 14.5px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="1">1 persona</option>
+            <option value="2">2 personas</option>
+            <option value="3">3 personas</option>
+            <option value="4">4 personas</option>
+            <option value="5">5 personas</option>
+            <option value="6">6 personas</option>
+          </select>
+          <select id="rsv2-guests-en" lang="en" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 9px 10px; font-size: 14.5px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="1">1 guest</option>
+            <option value="2">2 guests</option>
+            <option value="3">3 guests</option>
+            <option value="4">4 guests</option>
+            <option value="5">5 guests</option>
+            <option value="6">6 guests</option>
+          </select>
+        </div>
+        <div style="flex: 1 1 190px;">
+          <label for="rsv2-room-es" style="display: block; margin-bottom: 4px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Habitación</span><span lang="en">Room</span></label>
+          <select id="rsv2-room-es" lang="es" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 9px 10px; font-size: 14.5px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="any">La que esté disponible</option>
+            <option value="reencuentro">Reencuentro — Suite Nupcial</option>
+            <option value="bellavista">Bellavista</option>
+            <option value="suenos">De los Sueños</option>
+            <option value="erudito">Erudito</option>
+            <option value="suspiro">Suspiro</option>
+            <option value="jurisconsulto">Jurisconsulto</option>
+            <option value="compania">Compañía</option>
+          </select>
+          <select id="rsv2-room-en" lang="en" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 9px 10px; font-size: 14.5px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="any">Any available room</option>
+            <option value="reencuentro">Reencuentro — Bridal Suite</option>
+            <option value="bellavista">Bellavista</option>
+            <option value="suenos">De los Sueños</option>
+            <option value="erudito">Erudito</option>
+            <option value="suspiro">Suspiro</option>
+            <option value="jurisconsulto">Jurisconsulto</option>
+            <option value="compania">Compañía</option>
+          </select>
+        </div>
+        <button type="button" onclick="csbSubmit('rsv2', false)" class="d-inline-flex align-items-center justify-content-center" style="flex: 1 1 200px; gap: 9px; background: var(--accent, #A6512E); color: #FBF7F0; border: none; border-radius: 4px; padding: 10px 16px; font-size: 15px; font-weight: 600; cursor: pointer;" data-hover="background: color-mix(in oklab, var(--accent, #A6512E) 82%, black);">
+          <i class="bi bi-whatsapp" style="font-size: 17px;"></i>
+          <span lang="es">Reservar</span><span lang="en">Book now</span>
+        </button>
+        <div id="rsv2-error" role="alert" style="display: none; flex-basis: 100%; margin-top: 2px; font-size: 14px; font-weight: 600; color: #A3341F;"></div>
+      </div>
+      <div class="d-flex flex-wrap align-items-center" style="gap: 22px; margin-top: 4px;">
+        <a href="#habitaciones" class="d-inline-flex align-items-center" style="gap: 8px; color: rgba(251,247,240,0.88); text-decoration: none; font-size: 15px; font-weight: 600;" data-hover="color: #FBF7F0;">
+          <span lang="es">Ver habitaciones</span><span lang="en">See the rooms</span>
+          <i class="bi bi-arrow-down"></i>
+        </a>
+        <a href="tel:+529515160133" class="d-inline-flex align-items-center" style="gap: 8px; color: rgba(251,247,240,0.88); text-decoration: none; font-size: 15px; font-weight: 600;" data-hover="color: #FBF7F0;">
+          <i class="bi bi-telephone"></i>
+          <span>951 516 0133</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <!-- ============ LA CASA ============ -->
+<section id="la-casa" data-screen-label="La casa" style="background: #F3EBDE; padding: 96px 0;">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div style="display: flex; flex-direction: column; gap: 18px; max-width: 560px;">
+          <p style="margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: var(--accent, #A6512E);">
+            <span lang="es">La casa</span><span lang="en">The house</span>
+          </p>
+          <h2 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: clamp(32px, 3.6vw, 44px); line-height: 1.12; color: #2E2620; text-wrap: balance;">
+            <span lang="es">Una casona con siete balcones a la calle Morelos</span>
+            <span lang="en">A townhouse with seven balconies over Morelos street</span>
+          </h2>
+          <p style="margin: 0; font-size: 17px; line-height: 1.65; color: #4C4238;">
+            <span lang="es">Casa Siete Balcones está en pleno Centro Histórico de Oaxaca, sobre la Av. Morelos y a media calle del andador Macedonio Alcalá. Enfrente, la Biblioteca Pública del Estado y el Museo de Arte Contemporáneo; alrededor, el vivir oaxaqueño de todos los días.</span>
+            <span lang="en">Casa Siete Balcones sits in the heart of Oaxaca's historic center, on Av. Morelos, half a block from the Macedonio Alcalá promenade. Across the street, the State Public Library and the Museum of Contemporary Art; all around, everyday Oaxacan life.</span>
+          </p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.65; color: #4C4238;">
+            <span lang="es">La casa toma su nombre de los siete balcones de herrería que se asoman a la calle y conserva su carácter de siempre: pisos de barro, muros gruesos, arcos, madera y hierro forjado. Siete habitaciones, cada una con nombre e historia propia, y un trato de casa.</span>
+            <span lang="en">The house takes its name from its seven wrought-iron balconies and keeps its original character: clay-tile floors, thick walls, arches, wood and forged iron. Seven rooms, each with its own name and story, and the warmth of a home.</span>
+          </p>
+          <div class="d-flex flex-wrap" style="gap: 36px; margin-top: 14px; border-top: 1px solid #DCCDB8; padding-top: 22px;">
+            <div style="display: flex; flex-direction: column; gap: 2px;">
+              <span style="font-family: Marcellus, serif; font-size: 30px; color: #2E2620;">07</span>
+              <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E6053;"><span lang="es">Habitaciones</span><span lang="en">Rooms</span></span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 2px;">
+              <span style="font-family: Marcellus, serif; font-size: 30px; color: #2E2620;">350 m</span>
+              <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E6053;"><span lang="es">del Zócalo</span><span lang="en">from the Zócalo</span></span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 2px;">
+              <span style="font-family: Marcellus, serif; font-size: 30px; color: #2E2620;">24 h</span>
+              <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E6053;"><span lang="es">Recepción</span><span lang="en">Front desk</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="row g-3 align-items-start">
+          <div class="col-7">
+            <img src="https://i.ibb.co/mrYQSgFC/Habitaci-n-de-los-sue-os-2.jpg" alt="Habitación De los Sueños" referrerpolicy="no-referrer" style="width: 100%; height: 420px; object-fit: cover; border-radius: 4px; box-shadow: 0 18px 40px rgba(46,38,32,0.18);">
+          </div>
+          <div class="col-5" style="padding-top: 56px;">
+            <img src="https://i.ibb.co/mCf2CgY0/Habitaci-n-suspiro-2.jpg" alt="Habitación Suspiro" referrerpolicy="no-referrer" style="width: 100%; height: 340px; object-fit: cover; border-radius: 4px; box-shadow: 0 18px 40px rgba(46,38,32,0.18);">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- ============ HABITACIONES ============ -->
+<section id="habitaciones" data-screen-label="Habitaciones" style="padding: 96px 0;">
+  <div class="container">
+    <div style="display: flex; flex-direction: column; gap: 14px; max-width: 720px; margin-bottom: 48px;">
+      <p style="margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: var(--accent, #A6512E);">
+        <span lang="es">Las siete habitaciones</span><span lang="en">The seven rooms</span>
+      </p>
+      <h2 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: clamp(32px, 3.6vw, 44px); line-height: 1.12; color: #2E2620; text-wrap: balance;">
+        <span lang="es">Cada cuarto tiene nombre e historia</span>
+        <span lang="en">Every room has a name and a story</span>
+      </h2>
+      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #6E6053;">
+        <span lang="es">Tarifas por noche con desayuno incluido; pueden variar según temporada. Reserva al 951 516 0133.</span>
+        <span lang="en">Nightly rates include breakfast; they may vary by season. Book at +52 951 516 0133.</span>
+      </p>
+    </div>
+
+    <!-- Destacada: Reencuentro -->
+    <article style="background: #FFFDF9; border: 1px solid #E4D9C8; border-radius: 8px; overflow: hidden; margin-bottom: 28px;">
+      <div class="row g-0">
+        <div class="col-lg-7">
+          <div id="car-reencuentro" class="carousel slide" style="height: 100%;">
+            <div class="carousel-inner" style="height: 100%;">
+              <div class="carousel-item active" style="height: 100%;">
+                <img src="https://i.ibb.co/jPdCT1Yj/Habitaci-n-reencuentro-1.jpg" alt="Habitación Reencuentro" referrerpolicy="no-referrer" style="width: 100%; height: 100%; min-height: 380px; object-fit: cover;">
+              </div>
+              <div class="carousel-item" style="height: 100%;">
+                <img src="https://i.ibb.co/DHsyfS5P/Habitaci-n-reencuentro-2.jpg" alt="Habitación Reencuentro, otra vista" referrerpolicy="no-referrer" style="width: 100%; height: 100%; min-height: 380px; object-fit: cover;">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#car-reencuentro" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span></button>
+            <button class="carousel-control-next" type="button" data-bs-target="#car-reencuentro" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span></button>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div style="padding: 36px 34px; display: flex; flex-direction: column; gap: 14px; height: 100%;">
+            <div class="d-flex align-items-center" style="gap: 12px;">
+              <span style="background: color-mix(in oklab, var(--accent, #A6512E) 12%, #FFFDF9); color: var(--accent, #A6512E); font-size: 11.5px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; padding: 5px 12px; border-radius: 999px;">
+                <span lang="es">Suite nupcial</span><span lang="en">Bridal suite</span>
+              </span>
+            </div>
+            <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 34px; color: #2E2620;">
+              <span style="color: #B9A88F; font-size: 20px; margin-right: 8px;">01</span>Reencuentro
+            </h3>
+            <p style="margin: 0; font-style: italic; font-size: 15.5px; line-height: 1.5; color: #8A7A66;">
+              <span lang="es">“Algo tiene el amor en la distancia: la pasión de los reencuentros.”</span>
+              <span lang="en">“Love at a distance has something no other love has: the passion of reunion.”</span>
+            </p>
+            <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4C4238;">
+              <span lang="es">Nuestra suite nupcial, la consentida de la casa por el ambiente romántico que la envuelve. Balcón sobre la Av. Morelos, frente a la Biblioteca.</span>
+              <span lang="en">Our bridal suite — the house favorite for its romantic air. Balcony over Av. Morelos, across from the Library.</span>
+            </p>
+            <div style="display: flex; flex-direction: column; gap: 9px; margin-top: 4px;">
+              <div class="d-flex" style="gap: 11px; align-items: baseline;"><i class="bi bi-people" style="color: var(--accent, #A6512E); width: 18px; text-align: center;"></i><span style="font-size: 15px; color: #4C4238;"><span lang="es">Para 1–4 personas</span><span lang="en">Sleeps 1–4</span></span></div>
+              <div class="d-flex" style="gap: 11px; align-items: baseline;"><i class="bi bi-moon-stars" style="color: var(--accent, #A6512E); width: 18px; text-align: center;"></i><span style="font-size: 15px; color: #4C4238;"><span lang="es">Cama King · sofá cama y cama extra opcionales</span><span lang="en">King bed · optional sofa bed &amp; extra twin</span></span></div>
+              <div class="d-flex" style="gap: 11px; align-items: baseline;"><i class="bi bi-door-open" style="color: var(--accent, #A6512E); width: 18px; text-align: center;"></i><span style="font-size: 15px; color: #4C4238;"><span lang="es">Balcón sobre Av. Morelos</span><span lang="en">Balcony over Av. Morelos</span></span></div>
+            </div>
+
+              <div class="d-flex justify-content-between align-items-baseline flex-wrap" style="gap: 8px; border-top: 1px solid #E4D9C8; padding-top: 16px;">
+                <div style="font-size: 15px; color: #6E6053;">
+                  <span lang="es">Desde</span><span lang="en">From</span>
+                  <strong style="font-family: Marcellus, serif; font-size: 26px; color: #2E2620; margin: 0 4px;">$1,700</strong>
+                  <span lang="es">MXN / noche</span><span lang="en">MXN / night</span>
+                </div>
+                <span style="font-size: 13px; color: #8A7A66;"><span lang="es">Desayuno incluido</span><span lang="en">Breakfast included</span></span>
+              </div>
+
+            <button type="button" onclick="csbReserveCard(this)" class="d-inline-flex align-items-center justify-content-center" style="gap: 9px; margin-top: auto; background: transparent; border: 1px solid var(--accent, #A6512E); color: var(--accent, #A6512E); border-radius: 2px; padding: 10px 16px; font-size: 14.5px; font-weight: 600; cursor: pointer; width: 100%;" data-hover="background: var(--accent, #A6512E); color: #FBF7F0;">
+              <i class="bi bi-whatsapp"></i>
+              <span lang="es">Reservar esta habitación</span><span lang="en">Book this room</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Grid de 6 -->
+    <div class="row g-4">
+
+      <!-- Bellavista -->
+      <div class="col-md-6 col-lg-4 d-flex">
+        <article class="d-flex flex-column w-100" style="background: #FFFDF9; border: 1px solid #E4D9C8; border-radius: 8px; overflow: hidden;">
+          <div id="car-bellavista" class="carousel slide">
+            <div class="carousel-inner">
+              <div class="carousel-item active"><img src="https://i.ibb.co/1GcMbPpm/Habitaci-n-bellavista-1.jpg" alt="Habitación Bellavista" referrerpolicy="no-referrer" style="width: 100%; height: 235px; object-fit: cover;"></div>
+              <div class="carousel-item"><img src="https://i.ibb.co/JFrHKvv2/Habitaci-n-bellavista-2.jpg" alt="Habitación Bellavista, otra vista" referrerpolicy="no-referrer" style="width: 100%; height: 235px; object-fit: cover;"></div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#car-bellavista" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span></button>
+            <button class="carousel-control-next" type="button" data-bs-target="#car-bellavista" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span></button>
+          </div>
+          <div class="d-flex flex-column flex-grow-1" style="padding: 26px 24px; gap: 11px;">
+            <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 26px; color: #2E2620;"><span style="color: #B9A88F; font-size: 17px; margin-right: 7px;">02</span>Bellavista</h3>
+            <p style="margin: 0; font-style: italic; font-size: 14.5px; line-height: 1.5; color: #8A7A66;">
+              <span lang="es">“El colorido del Alcalá y el vivir oaxaqueño, desde tu balcón.”</span>
+              <span lang="en">“The color of the Alcalá and everyday Oaxaca, from your balcony.”</span>
+            </p>
+            <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4C4238;">
+              <span lang="es">La mejor vista de la casa: el andador Macedonio Alcalá y la Av. Morelos se cruzan bajo su balcón, en el corazón del centro.</span>
+              <span lang="en">The best view in the house: the Macedonio Alcalá promenade and Av. Morelos meet right below its balcony.</span>
+            </p>
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-people" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Para 1–2 personas</span><span lang="en">Sleeps 1–2</span></span></div>
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-moon-stars" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Solo cama King, sin camas adicionales</span><span lang="en">King bed only, no extra beds</span></span></div>
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-binoculars" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Balcón esquinero: Alcalá y Morelos</span><span lang="en">Corner balcony: Alcalá &amp; Morelos</span></span></div>
+            </div>
+
+              <div class="d-flex justify-content-between align-items-baseline flex-wrap" style="gap: 6px; border-top: 1px solid #E4D9C8; padding-top: 14px;">
+                <div style="font-size: 14px; color: #6E6053;"><span lang="es">Desde</span><span lang="en">From</span> <strong style="font-family: Marcellus, serif; font-size: 22px; color: #2E2620; margin: 0 3px;">$1,500</strong> MXN</div>
+                <span style="font-size: 12.5px; color: #8A7A66;"><span lang="es">/ noche</span><span lang="en">/ night</span></span>
+              </div>
+
+            <button type="button" onclick="csbReserveCard(this)" class="d-inline-flex align-items-center justify-content-center" style="gap: 9px; margin-top: auto; background: transparent; border: 1px solid var(--accent, #A6512E); color: var(--accent, #A6512E); border-radius: 2px; padding: 10px 16px; font-size: 14.5px; font-weight: 600; cursor: pointer; width: 100%;" data-hover="background: var(--accent, #A6512E); color: #FBF7F0;">
+              <i class="bi bi-whatsapp"></i>
+              <span lang="es">Reservar esta habitación</span><span lang="en">Book this room</span>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- De los Sueños -->
+      <div class="col-md-6 col-lg-4 d-flex">
+        <article class="d-flex flex-column w-100" style="background: #FFFDF9; border: 1px solid #E4D9C8; border-radius: 8px; overflow: hidden;">
+          <div id="car-suenos" class="carousel slide">
+            <div class="carousel-inner">
+              <div class="carousel-item active"><img src="https://i.ibb.co/fGNjTW3P/Habitaci-n-de-los-sue-os-1.jpg" alt="Habitación De los Sueños" referrerpolicy="no-referrer" style="width: 100%; height: 235px; object-fit: cover;"></div>
+              <div class="carousel-item"><img src="https://i.ibb.co/mrYQSgFC/Habitaci-n-de-los-sue-os-2.jpg" alt="Habitación De los Sueños, otra vista" referrerpolicy="no-referrer" style="width: 100%; height: 235px; object-fit: cover;"></div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#car-suenos" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span></button>
+            <button class="carousel-control-next" type="button" data-bs-target="#car-suenos" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span></button>
+          </div>
+          <div class="d-flex flex-column flex-grow-1" style="padding: 26px 24px; gap: 11px;">
+            <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 26px; color: #2E2620;"><span style="color: #B9A88F; font-size: 17px; margin-right: 7px;">03</span>De los Sueños</h3>
+            <p style="margin: 0; font-style: italic; font-size: 14.5px; line-height: 1.5; color: #8A7A66;">
+              <span lang="es">“El cuarto donde nacían todos los sueños de la casa.”</span>
+              <span lang="en">“The room where all the dreams of this house were born.”</span>
+            </p>
+            <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4C4238;">
+              <span lang="es">Luminosa y acogedora: fue la oficina del propietario, y de ella nacían todos sus sueños. Le hará soñar con volver a Oaxaca.</span>
+              <span lang="en">Bright and welcoming — once the owner's office, where his dreams were born. It will make you dream of returning to Oaxaca.</span>
+            </p>
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-people" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Para 1–3 personas</span><span lang="en">Sleeps 1–3</span></span></div>
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-moon-stars" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Cama King, o 2–3 camas individuales</span><span lang="en">King bed, or 2–3 twin beds</span></span></div>
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-door-open" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Balcón frente a la Biblioteca Pública</span><span lang="en">Balcony facing the Public Library</span></span></div>
+            </div>
+
+              <div class="d-flex justify-content-between align-items-baseline flex-wrap" style="gap: 6px; border-top: 1px solid #E4D9C8; padding-top: 14px;">
+                <div style="font-size: 14px; color: #6E6053;"><span lang="es">Desde</span><span lang="en">From</span> <strong style="font-family: Marcellus, serif; font-size: 22px; color: #2E2620; margin: 0 3px;">$1,400</strong> MXN</div>
+                <span style="font-size: 12.5px; color: #8A7A66;"><span lang="es">/ noche</span><span lang="en">/ night</span></span>
+              </div>
+
+            <button type="button" onclick="csbReserveCard(this)" class="d-inline-flex align-items-center justify-content-center" style="gap: 9px; margin-top: auto; background: transparent; border: 1px solid var(--accent, #A6512E); color: var(--accent, #A6512E); border-radius: 2px; padding: 10px 16px; font-size: 14.5px; font-weight: 600; cursor: pointer; width: 100%;" data-hover="background: var(--accent, #A6512E); color: #FBF7F0;">
+              <i class="bi bi-whatsapp"></i>
+              <span lang="es">Reservar esta habitación</span><span lang="en">Book this room</span>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Erudito -->
+      <div class="col-md-6 col-lg-4 d-flex">
+        <article class="d-flex flex-column w-100" style="background: #FFFDF9; border: 1px solid #E4D9C8; border-radius: 8px; overflow: hidden;">
+          <div id="car-erudito" class="carousel slide">
+            <div class="carousel-inner">
+              <div class="carousel-item active"><img src="https://i.ibb.co/xKN5c2rz/Habitaci-n-erudito-2.jpg" alt="Habitación Erudito" referrerpolicy="no-referrer" style="width: 100%; height: 235px; object-fit: cover;"></div>
+              <div class="carousel-item"><img src="https://i.ibb.co/67ZZT9Lt/Habitaci-n-erudito-3.jpg" alt="Habitación Erudito, otra vista" referrerpolicy="no-referrer" style="width: 100%; height: 235px; object-fit: cover;"></div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#car-erudito" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span></button>
+            <button class="carousel-control-next" type="button" data-bs-target="#car-erudito" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span></button>
+          </div>
+          <div class="d-flex flex-column flex-grow-1" style="padding: 26px 24px; gap: 11px;">
+            <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 26px; color: #2E2620;"><span style="color: #B9A88F; font-size: 17px; margin-right: 7px;">04</span>Erudito</h3>
+            <p style="margin: 0; font-style: italic; font-size: 14.5px; line-height: 1.5; color: #8A7A66;">
+              <span lang="es">“Para quien goza de la lectura y el conocimiento.”</span>
+              <span lang="en">“For those who delight in reading and knowledge.”</span>
+            </p>
+            <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4C4238;">
+              <span lang="es">Frente a la majestuosa Biblioteca Pública del Estado, que le da nombre: desde sus rincones se disfruta esa bella creación.</span>
+              <span lang="en">Facing the majestic State Public Library that gives it its name — enjoy that beautiful building from every corner.</span>
+            </p>
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-people" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Para 1–4 personas</span><span lang="en">Sleeps 1–4</span></span></div>
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-moon-stars" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Cama King · sofá cama y cama extra opcionales</span><span lang="en">King bed · optional sofa bed &amp; extra twin</span></span></div>
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-door-open" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Balcón frente a la Biblioteca Pública</span><span lang="en">Balcony facing the Public Library</span></span></div>
+            </div>
+
+              <div class="d-flex justify-content-between align-items-baseline flex-wrap" style="gap: 6px; border-top: 1px solid #E4D9C8; padding-top: 14px;">
+                <div style="font-size: 14px; color: #6E6053;"><span lang="es">Desde</span><span lang="en">From</span> <strong style="font-family: Marcellus, serif; font-size: 22px; color: #2E2620; margin: 0 3px;">$1,400</strong> MXN</div>
+                <span style="font-size: 12.5px; color: #8A7A66;"><span lang="es">/ noche</span><span lang="en">/ night</span></span>
+              </div>
+
+            <button type="button" onclick="csbReserveCard(this)" class="d-inline-flex align-items-center justify-content-center" style="gap: 9px; margin-top: auto; background: transparent; border: 1px solid var(--accent, #A6512E); color: var(--accent, #A6512E); border-radius: 2px; padding: 10px 16px; font-size: 14.5px; font-weight: 600; cursor: pointer; width: 100%;" data-hover="background: var(--accent, #A6512E); color: #FBF7F0;">
+              <i class="bi bi-whatsapp"></i>
+              <span lang="es">Reservar esta habitación</span><span lang="en">Book this room</span>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Suspiro -->
+      <div class="col-md-6 col-lg-4 d-flex">
+        <article class="d-flex flex-column w-100" style="background: #FFFDF9; border: 1px solid #E4D9C8; border-radius: 8px; overflow: hidden;">
+          <div id="car-suspiro" class="carousel slide">
+            <div class="carousel-inner">
+              <div class="carousel-item active"><img src="https://i.ibb.co/RTywkXv1/Habitaci-n-suspiro-1.jpg" alt="Habitación Suspiro" referrerpolicy="no-referrer" style="width: 100%; height: 235px; object-fit: cover;"></div>
+              <div class="carousel-item"><img src="https://i.ibb.co/mCf2CgY0/Habitaci-n-suspiro-2.jpg" alt="Habitación Suspiro, otra vista" referrerpolicy="no-referrer" style="width: 100%; height: 235px; object-fit: cover;"></div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#car-suspiro" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span></button>
+            <button class="carousel-control-next" type="button" data-bs-target="#car-suspiro" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span></button>
+          </div>
+          <div class="d-flex flex-column flex-grow-1" style="padding: 26px 24px; gap: 11px;">
+            <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 26px; color: #2E2620;"><span style="color: #B9A88F; font-size: 17px; margin-right: 7px;">05</span>Suspiro</h3>
+            <p style="margin: 0; font-style: italic; font-size: 14.5px; line-height: 1.5; color: #8A7A66;">
+              <span lang="es">“Vuélveme tu suspiro… y estaré en este juego toda la vida.”</span>
+              <span lang="en">“Make me your sigh… and I will play this game for life.”</span>
+            </p>
+            <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4C4238;">
+              <span lang="es">Decoración colonial y sutil, con ese toque romántico que al entrar le roba un suspiro a cualquiera.</span>
+              <span lang="en">Subtle colonial décor with a romantic touch that steals a sigh from anyone who walks in.</span>
+            </p>
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-people" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Para 1–4 personas</span><span lang="en">Sleeps 1–4</span></span></div>
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-moon-stars" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Cama King · sofá cama y cama extra opcionales</span><span lang="en">King bed · optional sofa bed &amp; extra twin</span></span></div>
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-door-open" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Balcón sobre Av. Morelos</span><span lang="en">Balcony over Av. Morelos</span></span></div>
+            </div>
+
+              <div class="d-flex justify-content-between align-items-baseline flex-wrap" style="gap: 6px; border-top: 1px solid #E4D9C8; padding-top: 14px;">
+                <div style="font-size: 14px; color: #6E6053;"><span lang="es">Desde</span><span lang="en">From</span> <strong style="font-family: Marcellus, serif; font-size: 22px; color: #2E2620; margin: 0 3px;">$1,400</strong> MXN</div>
+                <span style="font-size: 12.5px; color: #8A7A66;"><span lang="es">/ noche</span><span lang="en">/ night</span></span>
+              </div>
+
+            <button type="button" onclick="csbReserveCard(this)" class="d-inline-flex align-items-center justify-content-center" style="gap: 9px; margin-top: auto; background: transparent; border: 1px solid var(--accent, #A6512E); color: var(--accent, #A6512E); border-radius: 2px; padding: 10px 16px; font-size: 14.5px; font-weight: 600; cursor: pointer; width: 100%;" data-hover="background: var(--accent, #A6512E); color: #FBF7F0;">
+              <i class="bi bi-whatsapp"></i>
+              <span lang="es">Reservar esta habitación</span><span lang="en">Book this room</span>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Jurisconsulto -->
+      <div class="col-md-6 col-lg-4 d-flex">
+        <article class="d-flex flex-column w-100" style="background: #FFFDF9; border: 1px solid #E4D9C8; border-radius: 8px; overflow: hidden;">
+          <div id="car-juris" class="carousel slide">
+            <div class="carousel-inner">
+              <div class="carousel-item active"><img src="https://i.ibb.co/75LGKP4/Habitaci-n-Jurisconsulto-1.jpg" alt="Habitación Jurisconsulto" referrerpolicy="no-referrer" style="width: 100%; height: 235px; object-fit: cover;"></div>
+              <div class="carousel-item"><img src="https://i.ibb.co/SwJHhgrn/Habitaci-n-Jurisconsulto-2.jpg" alt="Habitación Jurisconsulto, otra vista" referrerpolicy="no-referrer" style="width: 100%; height: 235px; object-fit: cover;"></div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#car-juris" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span></button>
+            <button class="carousel-control-next" type="button" data-bs-target="#car-juris" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span></button>
+          </div>
+          <div class="d-flex flex-column flex-grow-1" style="padding: 26px 24px; gap: 11px;">
+            <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 26px; color: #2E2620;"><span style="color: #B9A88F; font-size: 17px; margin-right: 7px;">06</span>Jurisconsulto</h3>
+            <p style="margin: 0; font-style: italic; font-size: 14.5px; line-height: 1.5; color: #8A7A66;">
+              <span lang="es">“En honor a Benito Juárez, el más grande jurisconsulto de México.”</span>
+              <span lang="en">“Honoring Benito Juárez, Mexico's greatest jurist.”</span>
+            </p>
+            <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4C4238;">
+              <span lang="es">Su balcón mira a la antigua Facultad de Derecho — que tuvo como alumno a Benito Juárez — sobre el andador turístico.</span>
+              <span lang="en">Its balcony faces the old Law School — where Benito Juárez once studied — over the tourist promenade.</span>
+            </p>
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-people" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Para 1–3 personas</span><span lang="en">Sleeps 1–3</span></span></div>
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-moon-stars" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Cama King, o 2–3 camas individuales</span><span lang="en">King bed, or 2–3 twin beds</span></span></div>
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-door-open" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Balcón a la Facultad de Derecho</span><span lang="en">Balcony facing the old Law School</span></span></div>
+            </div>
+
+              <div class="d-flex justify-content-between align-items-baseline flex-wrap" style="gap: 6px; border-top: 1px solid #E4D9C8; padding-top: 14px;">
+                <div style="font-size: 14px; color: #6E6053;"><span lang="es">Desde</span><span lang="en">From</span> <strong style="font-family: Marcellus, serif; font-size: 22px; color: #2E2620; margin: 0 3px;">$1,400</strong> MXN</div>
+                <span style="font-size: 12.5px; color: #8A7A66;"><span lang="es">/ noche</span><span lang="en">/ night</span></span>
+              </div>
+
+            <button type="button" onclick="csbReserveCard(this)" class="d-inline-flex align-items-center justify-content-center" style="gap: 9px; margin-top: auto; background: transparent; border: 1px solid var(--accent, #A6512E); color: var(--accent, #A6512E); border-radius: 2px; padding: 10px 16px; font-size: 14.5px; font-weight: 600; cursor: pointer; width: 100%;" data-hover="background: var(--accent, #A6512E); color: #FBF7F0;">
+              <i class="bi bi-whatsapp"></i>
+              <span lang="es">Reservar esta habitación</span><span lang="en">Book this room</span>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Compañía -->
+      <div class="col-md-6 col-lg-4 d-flex">
+        <article class="d-flex flex-column w-100" style="background: #FFFDF9; border: 1px solid #E4D9C8; border-radius: 8px; overflow: hidden;">
+          <div id="car-compania" class="carousel slide">
+            <div class="carousel-inner">
+              <div class="carousel-item active"><img src="https://i.ibb.co/prBJq923/Habitaci-n-Compa-a-1.jpg" alt="Habitación Compañía" referrerpolicy="no-referrer" style="width: 100%; height: 235px; object-fit: cover;"></div>
+              <div class="carousel-item"><img src="https://i.ibb.co/HT4D924t/Habitaci-n-compa-a-2.jpg" alt="Habitación Compañía, otra vista" referrerpolicy="no-referrer" style="width: 100%; height: 235px; object-fit: cover;"></div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#car-compania" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span></button>
+            <button class="carousel-control-next" type="button" data-bs-target="#car-compania" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span></button>
+          </div>
+          <div class="d-flex flex-column flex-grow-1" style="padding: 26px 24px; gap: 11px;">
+            <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 26px; color: #2E2620;"><span style="color: #B9A88F; font-size: 17px; margin-right: 7px;">07</span>Compañía</h3>
+            <p style="margin: 0; font-style: italic; font-size: 14.5px; line-height: 1.5; color: #8A7A66;">
+              <span lang="es">“Estar en compañía no es estar con alguien, sino estar en alguien.”</span>
+              <span lang="en">“Being in company is not being with someone, but within someone.”</span>
+            </p>
+            <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4C4238;">
+              <span lang="es">Al interior de la casa, la más cómoda para tres: recámara con cama King y un anexo con cama individual, baño y TV.</span>
+              <span lang="en">Inside the house, our most comfortable room for three: a King bedroom plus a small annex with twin bed, bath and TV.</span>
+            </p>
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-people" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Para 1–3 personas</span><span lang="en">Sleeps 1–3</span></span></div>
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-moon-stars" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Cama King + anexo con cama individual</span><span lang="en">King bed + annex with twin bed</span></span></div>
+              <div class="d-flex" style="gap: 10px; align-items: baseline;"><i class="bi bi-house-door" style="color: var(--accent, #A6512E); width: 17px; text-align: center;"></i><span style="font-size: 14.5px; color: #4C4238;"><span lang="es">Interior, sin balcón · entrada independiente opcional</span><span lang="en">Interior, no balcony · optional private entrance</span></span></div>
+            </div>
+
+              <div class="d-flex justify-content-between align-items-baseline flex-wrap" style="gap: 6px; border-top: 1px solid #E4D9C8; padding-top: 14px;">
+                <div style="font-size: 14px; color: #6E6053;"><span lang="es">Desde</span><span lang="en">From</span> <strong style="font-family: Marcellus, serif; font-size: 22px; color: #2E2620; margin: 0 3px;">$1,600</strong> MXN</div>
+                <span style="font-size: 12.5px; color: #8A7A66;"><span lang="es">/ noche</span><span lang="en">/ night</span></span>
+              </div>
+
+            <button type="button" onclick="csbReserveCard(this)" class="d-inline-flex align-items-center justify-content-center" style="gap: 9px; margin-top: auto; background: transparent; border: 1px solid var(--accent, #A6512E); color: var(--accent, #A6512E); border-radius: 2px; padding: 10px 16px; font-size: 14.5px; font-weight: 600; cursor: pointer; width: 100%;" data-hover="background: var(--accent, #A6512E); color: #FBF7F0;">
+              <i class="bi bi-whatsapp"></i>
+              <span lang="es">Reservar esta habitación</span><span lang="en">Book this room</span>
+            </button>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ============ RESERVAR ============ -->
+<section id="reservar" data-screen-label="Reservar" style="background: #F3EBDE; padding: 96px 0;">
+  <div class="container" style="max-width: 960px;">
+    <div style="display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center; margin-bottom: 34px;">
+      <p style="margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: var(--accent, #A6512E);">
+        <span lang="es">Reservas</span><span lang="en">Bookings</span>
+      </p>
+      <h2 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: clamp(32px, 3.6vw, 44px); line-height: 1.12; color: #2E2620; text-wrap: balance;">
+        <span lang="es">Reserva directo por WhatsApp</span>
+        <span lang="en">Book directly on WhatsApp</span>
+      </h2>
+      <p style="margin: 0; max-width: 560px; font-size: 16px; line-height: 1.6; color: #6E6053;">
+        <span lang="es">Elige tus fechas y habitación; tu mensaje llega directo a la recepción del hotel.</span>
+        <span lang="en">Pick your dates and room; your message goes straight to the hotel's front desk.</span>
+      </p>
+    </div>
+    <div style="background: #FFFDF9; border: 1px solid #E4D9C8; border-radius: 8px; padding: 30px 28px;">
+      <div class="row g-3">
+        <div class="col-6 col-lg-3">
+          <label for="rsv-in" style="display: block; margin-bottom: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Llegada</span><span lang="en">Check-in</span></label>
+          <input type="date" id="rsv-in" class="form-control" style="border: 1px solid #DCCDB8; background: #FFFFFF; border-radius: 4px; padding: 10px 12px; font-size: 15px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+        </div>
+        <div class="col-6 col-lg-3">
+          <label for="rsv-out" style="display: block; margin-bottom: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Salida</span><span lang="en">Check-out</span></label>
+          <input type="date" id="rsv-out" class="form-control" style="border: 1px solid #DCCDB8; background: #FFFFFF; border-radius: 4px; padding: 10px 12px; font-size: 15px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+        </div>
+        <div class="col-6 col-lg-2">
+          <label for="rsv-guests-es" style="display: block; margin-bottom: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Huéspedes</span><span lang="en">Guests</span></label>
+          <select id="rsv-guests-es" lang="es" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 10px 12px; font-size: 15px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="1">1 persona</option>
+            <option value="2">2 personas</option>
+            <option value="3">3 personas</option>
+            <option value="4">4 personas</option>
+            <option value="5">5 personas</option>
+            <option value="6">6 personas</option>
+          </select>
+          <select id="rsv-guests-en" lang="en" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 10px 12px; font-size: 15px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="1">1 guest</option>
+            <option value="2">2 guests</option>
+            <option value="3">3 guests</option>
+            <option value="4">4 guests</option>
+            <option value="5">5 guests</option>
+            <option value="6">6 guests</option>
+          </select>
+        </div>
+        <div class="col-6 col-lg-4">
+          <label for="rsv-room-es" style="display: block; margin-bottom: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">Habitación</span><span lang="en">Room</span></label>
+          <select id="rsv-room-es" lang="es" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 10px 12px; font-size: 15px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="any">La que esté disponible</option>
+            <option value="reencuentro">Reencuentro — Suite Nupcial</option>
+            <option value="bellavista">Bellavista</option>
+            <option value="suenos">De los Sueños</option>
+            <option value="erudito">Erudito</option>
+            <option value="suspiro">Suspiro</option>
+            <option value="jurisconsulto">Jurisconsulto</option>
+            <option value="compania">Compañía</option>
+          </select>
+          <select id="rsv-room-en" lang="en" onchange="csbSync(this)" class="form-select" style="border: 1px solid #DCCDB8; background-color: #FFFFFF; border-radius: 4px; padding: 10px 12px; font-size: 15px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+            <option value="any">Any available room</option>
+            <option value="reencuentro">Reencuentro — Bridal Suite</option>
+            <option value="bellavista">Bellavista</option>
+            <option value="suenos">De los Sueños</option>
+            <option value="erudito">Erudito</option>
+            <option value="suspiro">Suspiro</option>
+            <option value="jurisconsulto">Jurisconsulto</option>
+            <option value="compania">Compañía</option>
+          </select>
+        </div>
+      </div>
+      <div class="row g-3 align-items-end" style="margin-top: 2px;">
+        <div class="col-lg-6">
+          <label for="rsv-name" style="display: block; margin-bottom: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6E6053;"><span lang="es">A nombre de (opcional)</span><span lang="en">Name (optional)</span></label>
+          <input type="text" id="rsv-name" class="form-control" style="border: 1px solid #DCCDB8; background: #FFFFFF; border-radius: 4px; padding: 10px 12px; font-size: 15px; color: #2E2620;" data-focus="border-color: var(--accent, #A6512E); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent, #A6512E) 22%, transparent);">
+        </div>
+        <div class="col-lg-6">
+          <button type="button" onclick="csbSubmit('rsv', true)" class="w-100 d-inline-flex align-items-center justify-content-center" style="gap: 10px; background: var(--accent, #A6512E); color: #FBF7F0; border: none; border-radius: 4px; padding: 13px 20px; font-size: 15.5px; font-weight: 600; cursor: pointer;" data-hover="background: color-mix(in oklab, var(--accent, #A6512E) 82%, black);">
+            <i class="bi bi-whatsapp" style="font-size: 18px;"></i>
+            <span lang="es">Enviar reserva por WhatsApp</span><span lang="en">Send booking via WhatsApp</span>
+          </button>
+        </div>
+      </div>
+      <div id="rsv-error" role="alert" style="display: none; margin-top: 14px; font-size: 14.5px; font-weight: 600; color: #A3341F;"></div>
+      <p style="margin: 14px 0 0; font-size: 13.5px; line-height: 1.55; color: #8A7A66;">
+        <span lang="es">Sin pagos en línea: el hotel confirma disponibilidad y tarifa directamente contigo. También por teléfono: <a href="tel:+529515160133" style="font-weight: 600;">951 516 0133</a>.</span>
+        <span lang="en">No online payment — the hotel confirms availability and rate with you directly. Or call <a href="tel:+529515160133" style="font-weight: 600;">951 516 0133</a>.</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+  <!-- ============ SERVICIOS ============ -->
+<section id="servicios" data-screen-label="Servicios" style="background: #2E2620; padding: 96px 0;">
+  <div class="container">
+    <div style="display: flex; flex-direction: column; gap: 14px; max-width: 720px; margin-bottom: 52px;">
+      <p style="margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: color-mix(in oklab, var(--accent, #A6512E) 55%, #F3EBDE);">
+        <span lang="es">Servicios y amenidades</span><span lang="en">Amenities &amp; services</span>
+      </p>
+      <h2 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: clamp(32px, 3.6vw, 44px); line-height: 1.12; color: #F3EBDE; text-wrap: balance;">
+        <span lang="es">Lo necesario para quedarse a gusto</span>
+        <span lang="en">Everything you need to feel at home</span>
+      </h2>
+    </div>
+    <div class="row g-4 row-cols-1 row-cols-sm-2 row-cols-lg-3">
+      <div class="col d-flex">
+        <div class="d-flex flex-column w-100" style="gap: 10px; border: 1px solid rgba(243,235,222,0.16); border-radius: 8px; padding: 26px 24px;">
+          <i class="bi bi-cup-hot" style="font-size: 27px; color: color-mix(in oklab, var(--accent, #A6512E) 55%, #F3EBDE);"></i>
+          <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 21px; color: #F3EBDE;"><span lang="es">Desayuno incluido</span><span lang="en">Breakfast included</span></h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: rgba(243,235,222,0.72);"><span lang="es">Cada mañana, incluido en tu tarifa, antes de salir a caminar el centro.</span><span lang="en">Every morning, included in your rate, before you set out to walk the center.</span></p>
+        </div>
+      </div>
+      <div class="col d-flex">
+        <div class="d-flex flex-column w-100" style="gap: 10px; border: 1px solid rgba(243,235,222,0.16); border-radius: 8px; padding: 26px 24px;">
+          <i class="bi bi-wifi" style="font-size: 27px; color: color-mix(in oklab, var(--accent, #A6512E) 55%, #F3EBDE);"></i>
+          <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 21px; color: #F3EBDE;"><span lang="es">Wi-Fi gratuito</span><span lang="en">Free Wi-Fi</span></h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: rgba(243,235,222,0.72);"><span lang="es">En las habitaciones y en las áreas comunes de la casa.</span><span lang="en">In the rooms and throughout the common areas of the house.</span></p>
+        </div>
+      </div>
+      <div class="col d-flex">
+        <div class="d-flex flex-column w-100" style="gap: 10px; border: 1px solid rgba(243,235,222,0.16); border-radius: 8px; padding: 26px 24px;">
+          <i class="bi bi-door-open" style="font-size: 27px; color: color-mix(in oklab, var(--accent, #A6512E) 55%, #F3EBDE);"></i>
+          <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 21px; color: #F3EBDE;"><span lang="es">Balcones al centro</span><span lang="en">Balconies over the center</span></h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: rgba(243,235,222,0.72);"><span lang="es">Habitaciones con balcón propio sobre la Av. Morelos y el andador.</span><span lang="en">Rooms with their own balcony over Av. Morelos and the promenade.</span></p>
+        </div>
+      </div>
+      <div class="col d-flex">
+        <div class="d-flex flex-column w-100" style="gap: 10px; border: 1px solid rgba(243,235,222,0.16); border-radius: 8px; padding: 26px 24px;">
+          <i class="bi bi-flower1" style="font-size: 27px; color: color-mix(in oklab, var(--accent, #A6512E) 55%, #F3EBDE);"></i>
+          <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 21px; color: #F3EBDE;"><span lang="es">Patio central</span><span lang="en">Central courtyard</span></h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: rgba(243,235,222,0.72);"><span lang="es">Luz, plantas y calma en el corazón de la casona.</span><span lang="en">Light, plants and quiet in the middle of the old house.</span></p>
+        </div>
+      </div>
+      <div class="col d-flex">
+        <div class="d-flex flex-column w-100" style="gap: 10px; border: 1px solid rgba(243,235,222,0.16); border-radius: 8px; padding: 26px 24px;">
+          <i class="bi bi-bell" style="font-size: 27px; color: color-mix(in oklab, var(--accent, #A6512E) 55%, #F3EBDE);"></i>
+          <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 21px; color: #F3EBDE;"><span lang="es">Recepción 24 horas</span><span lang="en">24-hour front desk</span></h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: rgba(243,235,222,0.72);"><span lang="es">Atención personal y guarda de equipaje antes y después de tu estancia.</span><span lang="en">Personal attention and luggage storage before and after your stay.</span></p>
+        </div>
+      </div>
+      <div class="col d-flex">
+        <div class="d-flex flex-column w-100" style="gap: 10px; border: 1px solid rgba(243,235,222,0.16); border-radius: 8px; padding: 26px 24px;">
+          <i class="bi bi-tv" style="font-size: 27px; color: color-mix(in oklab, var(--accent, #A6512E) 55%, #F3EBDE);"></i>
+          <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 21px; color: #F3EBDE;"><span lang="es">Habitaciones equipadas</span><span lang="en">Well-equipped rooms</span></h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: rgba(243,235,222,0.72);"><span lang="es">Baño privado, TV por cable y aire acondicionado.</span><span lang="en">Private bath, cable TV and air conditioning.</span></p>
+        </div>
+      </div>
+      <div class="col d-flex">
+        <div class="d-flex flex-column w-100" style="gap: 10px; border: 1px solid rgba(243,235,222,0.16); border-radius: 8px; padding: 26px 24px;">
+          <i class="bi bi-gift" style="font-size: 27px; color: color-mix(in oklab, var(--accent, #A6512E) 55%, #F3EBDE);"></i>
+          <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 21px; color: #F3EBDE;"><span lang="es">Celebraciones y detalles</span><span lang="en">Celebrations &amp; special touches</span></h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: rgba(243,235,222,0.72);"><span lang="es">Decoración de luna de miel, champagne y cortesías para ocasiones especiales.</span><span lang="en">Honeymoon décor, champagne and courtesies for special occasions.</span></p>
+        </div>
+      </div>
+      <div class="col d-flex">
+        <div class="d-flex flex-column w-100" style="gap: 10px; border: 1px solid rgba(243,235,222,0.16); border-radius: 8px; padding: 26px 24px;">
+          <i class="bi bi-person-wheelchair" style="font-size: 27px; color: color-mix(in oklab, var(--accent, #A6512E) 55%, #F3EBDE);"></i>
+          <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 21px; color: #F3EBDE;"><span lang="es">Accesibilidad</span><span lang="en">Accessibility</span></h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: rgba(243,235,222,0.72);"><span lang="es">Andadera, silla para regadera y otros apoyos, disponibles al reservar.</span><span lang="en">Walker, shower chair and other aids, available on request.</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- ============ GALERIA ============ -->
+<section id="galeria" data-screen-label="Galería" style="background: #FBF7F0; padding: 96px 0;">
+  <div class="container">
+    <div style="display: flex; flex-direction: column; gap: 14px; max-width: 720px; margin-bottom: 34px;">
+      <p style="margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: var(--accent, #A6512E);">
+        <span lang="es">Galería</span><span lang="en">Gallery</span>
+      </p>
+      <h2 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: clamp(32px, 3.6vw, 44px); line-height: 1.12; color: #2E2620; text-wrap: balance;">
+        <span lang="es">La casa, por dentro</span>
+        <span lang="en">Inside the house</span>
+      </h2>
+      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #6E6053;">
+        <span lang="es">Haz clic en cualquier foto para verla en tamaño completo.</span>
+        <span lang="en">Click any photo to see it full size.</span>
+      </p>
+    </div>
+
+    <ul class="nav nav-pills" role="tablist" style="gap: 8px; --bs-nav-link-color: #6E6053; --bs-nav-link-hover-color: var(--accent, #A6512E); --bs-nav-pills-link-active-bg: var(--accent, #A6512E); --bs-nav-pills-link-active-color: #FBF7F0;">
+      <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#g-casa" type="button" role="tab" style="border: 1px solid #DCCDB8; border-radius: 999px; padding: 7px 18px; font-size: 14px; font-weight: 600;"><span lang="es">La casa</span><span lang="en">The house</span></button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#g-habitaciones" type="button" role="tab" style="border: 1px solid #DCCDB8; border-radius: 999px; padding: 7px 18px; font-size: 14px; font-weight: 600;"><span lang="es">Habitaciones y baños</span><span lang="en">Rooms &amp; baths</span></button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#g-eventos" type="button" role="tab" style="border: 1px solid #DCCDB8; border-radius: 999px; padding: 7px 18px; font-size: 14px; font-weight: 600;"><span lang="es">Desayuno y celebraciones</span><span lang="en">Breakfast &amp; events</span></button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#g-tradicion" type="button" role="tab" style="border: 1px solid #DCCDB8; border-radius: 999px; padding: 7px 18px; font-size: 14px; font-weight: 600;"><span lang="es">Tradición</span><span lang="en">Tradition</span></button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#g-acces" type="button" role="tab" style="border: 1px solid #DCCDB8; border-radius: 999px; padding: 7px 18px; font-size: 14px; font-weight: 600;"><span lang="es">Accesibilidad</span><span lang="en">Accessibility</span></button></li>
+    </ul>
+
+    <div class="tab-content" style="margin-top: 26px;">
+
+      <div class="tab-pane fade show active" id="g-casa" role="tabpanel">
+        <div class="row g-3">
+          <div class="col-12 col-md-8"><a href="https://i.ibb.co/yBbyMG0C/PATIO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/yBbyMG0C/PATIO.jpg" alt="Patio central" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/20p2Csn3/TERRAZA-1.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/20p2Csn3/TERRAZA-1.jpg" alt="Terraza" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/DFkLb8d/TERRAZA-2.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/DFkLb8d/TERRAZA-2.jpg" alt="Terraza, otra vista" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/Txn5T4p5/PASILLO-PRIMERO-PISO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/Txn5T4p5/PASILLO-PRIMERO-PISO.jpg" alt="Pasillo del primer piso" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/RkppsgYr/PASILLO-SEGUNDO-PISO-DESDE-EL-PATIO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/RkppsgYr/PASILLO-SEGUNDO-PISO-DESDE-EL-PATIO.jpg" alt="Pasillo del segundo piso desde el patio" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/YFsmvD7J/PASILLO-SEGUNDO-PISO-DESDE-EL-PATIO-2.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/YFsmvD7J/PASILLO-SEGUNDO-PISO-DESDE-EL-PATIO-2.jpg" alt="Pasillo del segundo piso, vista al patio" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/h1RPbPJx/PASILLO-2-DO-PISO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/h1RPbPJx/PASILLO-2-DO-PISO.jpg" alt="Pasillo del segundo piso" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/FbjW3cZ8/PASILLO-2-DO-PISO-2.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/FbjW3cZ8/PASILLO-2-DO-PISO-2.jpg" alt="Pasillo del segundo piso, otra vista" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/Q3WhqQgh/AREA-DE-DESCANSO-PASILLO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/Q3WhqQgh/AREA-DE-DESCANSO-PASILLO.jpg" alt="Área de descanso en el pasillo" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/0yDfyS61/ESPACIO-ACOGEDOR.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/0yDfyS61/ESPACIO-ACOGEDOR.jpg" alt="Espacio acogedor" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/ym2scvwy/CUADRO-PASILLO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/ym2scvwy/CUADRO-PASILLO.jpg" alt="Cuadro en el pasillo" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/6z8bQHG/VISTA-DEL-TECHO1.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/6z8bQHG/VISTA-DEL-TECHO1.jpg" alt="Vista desde el techo" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-12 col-md-8"><a href="https://i.ibb.co/gZkk46gC/VISTA-DEL-HOTEL-DESDE-BALCON-BELLAVISTA.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/gZkk46gC/VISTA-DEL-HOTEL-DESDE-BALCON-BELLAVISTA.jpg" alt="Vista del hotel desde el balcón de Bellavista" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/XfvnJsHR/BALCONES-BELLAVISTA.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/XfvnJsHR/BALCONES-BELLAVISTA.jpg" alt="Balcones de Bellavista" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/gZNgVDbz/BALCON-BELLAVISTA.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/gZNgVDbz/BALCON-BELLAVISTA.jpg" alt="Balcón Bellavista" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/4n37RPXg/BALCON-DERECHO-HABITACION-BELLAVISTA.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/4n37RPXg/BALCON-DERECHO-HABITACION-BELLAVISTA.jpg" alt="Balcón derecho de Bellavista" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/8nd0hzx4/BALCON-BELLAVISTA1.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/8nd0hzx4/BALCON-BELLAVISTA1.jpg" alt="Balcón Bellavista, otra vista" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/gMXJV0Vw/MODELO-EN-PASILLO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/gMXJV0Vw/MODELO-EN-PASILLO.jpg" alt="Retrato en el pasillo" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="g-habitaciones" role="tabpanel">
+        <div class="row g-3">
+          <div class="col-12 col-md-8"><a href="https://i.ibb.co/NnT396kc/HABITACION-DE-LOS-SUE-OS-CAMA-KING.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/NnT396kc/HABITACION-DE-LOS-SUE-OS-CAMA-KING.jpg" alt="De los Sueños con cama King" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/0RNZ4dwT/HABITACION-DE-LOS-SUE-OS-INDIVIDUALES.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/0RNZ4dwT/HABITACION-DE-LOS-SUE-OS-INDIVIDUALES.jpg" alt="De los Sueños con camas individuales" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/Z1vJdVbF/HABITACION-DE-LOS-SUE-OS-BALCON.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/Z1vJdVbF/HABITACION-DE-LOS-SUE-OS-BALCON.jpg" alt="Balcón de De los Sueños" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/WvbGwBYz/HABITACION-REENCUENTRO-CAMA-KING.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/WvbGwBYz/HABITACION-REENCUENTRO-CAMA-KING.jpg" alt="Reencuentro con cama King" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/TxFqcvKr/HABITACION-SUSPIRO-CAMA-KING.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/TxFqcvKr/HABITACION-SUSPIRO-CAMA-KING.jpg" alt="Suspiro con cama King" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/PsZkYmQF/HABITACION-ERUDITO-CAMA-KING.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/PsZkYmQF/HABITACION-ERUDITO-CAMA-KING.jpg" alt="Erudito con cama King" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/C5TVstJX/HABITACION-ERUDITO-KING-INDIVIDUAL-SOFA.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/C5TVstJX/HABITACION-ERUDITO-KING-INDIVIDUAL-SOFA.jpg" alt="Erudito con King, individual y sofá" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/hR1bnMCM/HABITACION-JURISCONSULTO-CAMA-KING.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/hR1bnMCM/HABITACION-JURISCONSULTO-CAMA-KING.jpg" alt="Jurisconsulto con cama King" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/ZRc2dXvJ/ESPEJO-HABITACION-JURISCONSULTO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/ZRc2dXvJ/ESPEJO-HABITACION-JURISCONSULTO.jpg" alt="Espejo de Jurisconsulto" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/VYhg1Xtw/TOCADOR-H5.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/VYhg1Xtw/TOCADOR-H5.jpg" alt="Tocador" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/5g6pFfvf/DECORACION-CAMA.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/5g6pFfvf/DECORACION-CAMA.jpg" alt="Decoración de cama" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/35BjD4nM/CAMA-DECORACION.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/35BjD4nM/CAMA-DECORACION.jpg" alt="Cama con decoración" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/xqNrBs94/MODELO-EN-HABITACION.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/xqNrBs94/MODELO-EN-HABITACION.jpg" alt="En la habitación" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/FLPnrg7F/MODELO-HABITACION.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/FLPnrg7F/MODELO-HABITACION.jpg" alt="Detalle de habitación" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/93db5NnD/DSC-7850.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/93db5NnD/DSC-7850.jpg" alt="Interior de la casa" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/GvP29ZFf/BA-O-H7.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/GvP29ZFf/BA-O-H7.jpg" alt="Baño" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/gL0rT96M/BA-O-H2.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/gL0rT96M/BA-O-H2.jpg" alt="Baño, otra vista" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/8DWFZYpJ/REGADERA.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/8DWFZYpJ/REGADERA.jpg" alt="Regadera" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/FbvWVM76/LAVABO-Y-ESPEJO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/FbvWVM76/LAVABO-Y-ESPEJO.jpg" alt="Lavabo y espejo" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/JRY1kgN2/TOALLAS-Y-BATAS.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/JRY1kgN2/TOALLAS-Y-BATAS.jpg" alt="Toallas y batas" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="g-eventos" role="tabpanel">
+        <div class="row g-3">
+          <div class="col-12 col-md-8"><a href="https://i.ibb.co/QvVHmPVc/DESAYUNO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/QvVHmPVc/DESAYUNO.jpg" alt="Desayuno" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/sSVV3Wp/BARRA.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/sSVV3Wp/BARRA.jpg" alt="Barra" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/nMtvD9SG/ANTOJITOS-BARRA.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/nMtvD9SG/ANTOJITOS-BARRA.jpg" alt="Antojitos en la barra" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/fV41pjhz/ANTOJITOS-EVENTO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/fV41pjhz/ANTOJITOS-EVENTO.jpg" alt="Antojitos para evento" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/wZ7ZFH1d/BEBIDAS-EVENTO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/wZ7ZFH1d/BEBIDAS-EVENTO.jpg" alt="Bebidas para evento" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/ynDtgCFR/MESA-ARREGLADA.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/ynDtgCFR/MESA-ARREGLADA.jpg" alt="Mesa arreglada" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/cSNwkbz8/AMBIENTE-FAMILIAR.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/cSNwkbz8/AMBIENTE-FAMILIAR.jpg" alt="Ambiente familiar" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/vxQS5L2S/CORTESIA-NI-OS.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/vxQS5L2S/CORTESIA-NI-OS.jpg" alt="Cortesía para niños" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/B2GWdgHy/DECORACION-LUNA-DE-MIEL.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/B2GWdgHy/DECORACION-LUNA-DE-MIEL.jpg" alt="Decoración de luna de miel" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/3Ykgq8gK/LUNAMIEL-HABITACION-REENCUENTRO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/3Ykgq8gK/LUNAMIEL-HABITACION-REENCUENTRO.jpg" alt="Luna de miel en Reencuentro" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/qMds7rV7/CHAMPAGNE-HABITACION-REENCUENTRO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/qMds7rV7/CHAMPAGNE-HABITACION-REENCUENTRO.jpg" alt="Champagne en Reencuentro" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/bgmPJhsY/DECORACION-HABITACION-SUSPIRO-GRACIAS.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/bgmPJhsY/DECORACION-HABITACION-SUSPIRO-GRACIAS.jpg" alt="Decoración en Suspiro" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/dJKnKCFN/SESION-FOTOS-NOVIO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/dJKnKCFN/SESION-FOTOS-NOVIO.jpg" alt="Sesión de fotos" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/Jjn7CvTt/RUEDA-DE-PRENSA.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/Jjn7CvTt/RUEDA-DE-PRENSA.jpg" alt="Rueda de prensa" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="g-tradicion" role="tabpanel">
+        <div class="row g-3">
+          <div class="col-12 col-md-8"><a href="https://i.ibb.co/Zp4xv6JL/CATRINA-ENTRADA.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/Zp4xv6JL/CATRINA-ENTRADA.jpg" alt="Catrina en la entrada" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/7dW76b9V/CATRINA-BALCON-SUSPIRO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/7dW76b9V/CATRINA-BALCON-SUSPIRO.jpg" alt="Catrina en el balcón de Suspiro" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/whfmYzdD/LOS-DIABLOS.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/whfmYzdD/LOS-DIABLOS.jpg" alt="Los diablos" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/TDsxtj55/DIABLO-MODELO.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/TDsxtj55/DIABLO-MODELO.jpg" alt="Diablo oaxaqueño" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/hx46mL43/TILICHE.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/hx46mL43/TILICHE.jpg" alt="Tiliche" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-4"><a href="https://i.ibb.co/9khHCrW7/TILICHE-EN-LA-ESQUINA.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/9khHCrW7/TILICHE-EN-LA-ESQUINA.jpg" alt="Tiliche en la esquina" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="g-acces" role="tabpanel">
+        <div class="row g-3">
+          <div class="col-6 col-md-3"><a href="https://i.ibb.co/d0R0c012/ANDADERA.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/d0R0c012/ANDADERA.jpg" alt="Andadera" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-3"><a href="https://i.ibb.co/WWjN7BpB/ANDADERA-CON-RUEDAS.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/WWjN7BpB/ANDADERA-CON-RUEDAS.jpg" alt="Andadera con ruedas" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-3"><a href="https://i.ibb.co/S4ydv2gt/SILLA-DE-BA-O.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/S4ydv2gt/SILLA-DE-BA-O.jpg" alt="Silla de baño" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-6 col-md-3"><a href="https://i.ibb.co/9fWcvqW/UTENSILIOS-DISCAPACIDAD.jpg" target="_blank" rel="noopener" class="d-block" style="border-radius: 4px; overflow: hidden; transition: opacity 0.15s;" data-hover="opacity: 0.88;"><img src="https://i.ibb.co/9fWcvqW/UTENSILIOS-DISCAPACIDAD.jpg" alt="Apoyos para personas con discapacidad" referrerpolicy="no-referrer" loading="lazy" style="width: 100%; height: 230px; object-fit: cover; display: block;"></a></div>
+          <div class="col-12">
+            <p style="margin: 6px 0 0; font-size: 14.5px; color: #6E6053;">
+              <span lang="es">Contamos con equipo de apoyo para huéspedes con movilidad reducida; solicítalo al momento de reservar.</span>
+              <span lang="en">Support equipment is available for guests with reduced mobility; please request it when booking.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ============ UBICACION ============ -->
+<section id="ubicacion" data-screen-label="Ubicación" style="background: #F3EBDE; padding: 96px 0;">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <div style="display: flex; flex-direction: column; gap: 18px;">
+          <p style="margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: var(--accent, #A6512E);">
+            <span lang="es">Ubicación y cómo llegar</span><span lang="en">Location &amp; getting here</span>
+          </p>
+          <h2 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: clamp(32px, 3.6vw, 44px); line-height: 1.12; color: #2E2620; text-wrap: balance;">
+            <span lang="es">En el corazón del Centro Histórico</span>
+            <span lang="en">In the heart of the historic center</span>
+          </h2>
+          <div style="background: #FFFDF9; border: 1px solid #E4D9C8; border-radius: 8px; padding: 24px; display: flex; flex-direction: column; gap: 14px;">
+            <div class="d-flex" style="gap: 12px;">
+              <i class="bi bi-geo-alt" style="color: var(--accent, #A6512E); font-size: 19px;"></i>
+              <div style="font-size: 15.5px; line-height: 1.55; color: #4C4238;">
+                Av. José María Morelos 800, Ruta Independencia,<br>Centro, 68000 Oaxaca de Juárez, Oax., México
+              </div>
+            </div>
+            <div class="d-flex" style="gap: 12px;">
+              <i class="bi bi-telephone" style="color: var(--accent, #A6512E); font-size: 19px;"></i>
+              <div style="font-size: 15.5px; line-height: 1.55; color: #4C4238;">
+                <a href="tel:+529515160133" style="font-weight: 600; text-decoration: none;">951 516 0133</a><br>
+                <span style="font-size: 13.5px; color: #8A7A66;"><span lang="es">Reservas y recepción, 24 horas</span><span lang="en">Bookings &amp; front desk, 24 hours</span></span>
+              </div>
+            </div>
+            <div class="d-flex" style="gap: 12px;">
+              <i class="bi bi-building" style="color: var(--accent, #A6512E); font-size: 19px;"></i>
+              <div style="font-size: 15.5px; line-height: 1.55; color: #4C4238;">
+                <span lang="es">Frente a la Biblioteca Pública del Estado y el MACO</span>
+                <span lang="en">Across from the State Public Library and the MACO museum</span>
+              </div>
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 0;">
+            <p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #6E6053;">
+              <span lang="es">A unos pasos</span><span lang="en">Steps away</span>
+            </p>
+            <div class="d-flex justify-content-between align-items-baseline" style="gap: 12px; padding: 10px 2px; border-bottom: 1px solid #DCCDB8;">
+              <span style="font-size: 15.5px; color: #2E2620;"><span lang="es">Andador Macedonio Alcalá</span><span lang="en">Macedonio Alcalá promenade</span></span>
+              <span style="font-size: 14px; color: #8A7A66; white-space: nowrap;"><span lang="es">a media calle</span><span lang="en">half a block</span></span>
+            </div>
+            <div class="d-flex justify-content-between align-items-baseline" style="gap: 12px; padding: 10px 2px; border-bottom: 1px solid #DCCDB8;">
+              <span style="font-size: 15.5px; color: #2E2620;"><span lang="es">Zócalo de Oaxaca</span><span lang="en">Oaxaca's Zócalo</span></span>
+              <span style="font-size: 14px; color: #8A7A66; white-space: nowrap;"><span lang="es">5 min a pie</span><span lang="en">5-min walk</span></span>
+            </div>
+            <div class="d-flex justify-content-between align-items-baseline" style="gap: 12px; padding: 10px 2px; border-bottom: 1px solid #DCCDB8;">
+              <span style="font-size: 15.5px; color: #2E2620;"><span lang="es">Teatro Macedonio Alcalá</span><span lang="en">Macedonio Alcalá Theater</span></span>
+              <span style="font-size: 14px; color: #8A7A66; white-space: nowrap;"><span lang="es">5 min a pie</span><span lang="en">5-min walk</span></span>
+            </div>
+            <div class="d-flex justify-content-between align-items-baseline" style="gap: 12px; padding: 10px 2px; border-bottom: 1px solid #DCCDB8;">
+              <span style="font-size: 15.5px; color: #2E2620;"><span lang="es">Templo de Santo Domingo</span><span lang="en">Santo Domingo church</span></span>
+              <span style="font-size: 14px; color: #8A7A66; white-space: nowrap;"><span lang="es">8 min a pie</span><span lang="en">8-min walk</span></span>
+            </div>
+            <div class="d-flex justify-content-between align-items-baseline" style="gap: 12px; padding: 10px 2px;">
+              <span style="font-size: 15.5px; color: #2E2620;"><span lang="es">Casa de Juárez</span><span lang="en">Casa de Juárez museum</span></span>
+              <span style="font-size: 14px; color: #8A7A66; white-space: nowrap;"><span lang="es">8 min a pie</span><span lang="en">8-min walk</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <iframe src="https://maps.google.com/maps?q=Hotel%20Casa%20Siete%20Balcones%2C%20Av.%20Jos%C3%A9%20Mar%C3%ADa%20Morelos%20800%2C%20Centro%2C%20Oaxaca%20de%20Ju%C3%A1rez&amp;z=17&amp;output=embed" title="Mapa: Hotel Casa Siete Balcones" loading="lazy" style="width: 100%; height: 100%; min-height: 460px; border: 1px solid #DCCDB8; border-radius: 8px;"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- ============ FOOTER ============ -->
+<footer data-screen-label="Pie de página" style="background: #241D17; color: #F3EBDE; padding: 64px 0 28px;">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <img src="assets/img/logo.png" alt="Logo Hotel Casa de Siete Balcones" style="width: 96px; height: auto; margin-bottom: 6px;">
+          <span style="font-family: Marcellus, serif; font-size: 24px; color: #F3EBDE;">Casa Siete Balcones</span>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: rgba(243,235,222,0.65); max-width: 380px;">
+            <span lang="es">Casona colonial de siete habitaciones en el Centro Histórico de Oaxaca. Desayuno incluido.</span>
+            <span lang="en">A seven-room colonial townhouse in Oaxaca's historic center. Breakfast included.</span>
+          </p>
+        </div>
+      </div>
+      <div class="col-6 col-lg-4">
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(243,235,222,0.5);"><span lang="es">Dirección</span><span lang="en">Address</span></span>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: rgba(243,235,222,0.85);">Av. José María Morelos 800,<br>Centro, 68000 Oaxaca de Juárez, Oax.</p>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(243,235,222,0.5);"><span lang="es">Reservas</span><span lang="en">Bookings</span></span>
+          <a href="tel:+529515160133" style="font-size: 17px; font-weight: 600; color: #F3EBDE; text-decoration: none;" data-hover="color: color-mix(in oklab, var(--accent, #A6512E) 55%, #F3EBDE);">951 516 0133</a>
+          <a href="https://wa.me/529515451646" target="_blank" rel="noopener" class="d-inline-flex align-items-center" style="gap: 8px; font-size: 15px; font-weight: 600; color: #F3EBDE; text-decoration: none;" data-hover="color: color-mix(in oklab, var(--accent, #A6512E) 55%, #F3EBDE);"><i class="bi bi-whatsapp"></i>WhatsApp: +52 951 545 1646</a>
+          <span style="font-size: 13.5px; color: rgba(243,235,222,0.55);"><span lang="es">Recepción 24 horas</span><span lang="en">24-hour front desk</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="d-flex justify-content-between flex-wrap" style="gap: 10px; border-top: 1px solid rgba(243,235,222,0.14); margin-top: 44px; padding-top: 20px;">
+      <span style="font-size: 13.5px; color: rgba(243,235,222,0.5);">© 2026 Hotel Casa Siete Balcones</span>
+      <span style="font-size: 13.5px; color: rgba(243,235,222,0.5);"><span lang="es">Centro Histórico · Oaxaca de Juárez, México</span><span lang="en">Historic Center · Oaxaca de Juárez, Mexico</span></span>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
